@@ -25,6 +25,8 @@
   #define DAC_DATA_SIZE (GRID_X_END - GRID_X_START + 1)  // размер массива данных для ЦАП
   #define SIGNAL_LENGTH (GRID_X_END - GRID_X_START + 1)
   #define LINE_HALF_THICKNESS 1 //Полутолщина линии (1 => толщина 3 пикселя; 2 => толщина 5 пикселей)
+
+  #define NEW_CONSTAINT_FOR_GITHUB 867
 /* USER CODE END PD */
 
 /* Private macro -------------------------------------------------------------*/
