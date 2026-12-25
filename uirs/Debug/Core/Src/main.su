@@ -1,0 +1,15 @@
+main.c:80:9:isGridPixel	32	static
+main.c:106:6:restorePixel	16	static
+main.c:120:10:getSignalHeightInColumn	24	static
+main.c:148:6:updateDACData	24	static
+main.c:162:20:updateDACDataAtIndex	24	static
+main.c:172:20:drawThickPixel	24	static
+main.c:183:20:restoreThickPixel	24	static
+main.c:195:13:SetWaveformFrequency	128	static
+main.c:248:5:main	112	static
+main.c:476:6:SystemClock_Config	88	static
+main.c:528:13:MX_DAC_Init	16	static
+main.c:566:13:MX_SPI1_Init	8	static
+main.c:604:13:MX_TIM8_Init	40	static
+main.c:654:13:MX_GPIO_Init	48	static
+main.c:693:6:Error_Handler	4	static,ignoring_inline_asm
